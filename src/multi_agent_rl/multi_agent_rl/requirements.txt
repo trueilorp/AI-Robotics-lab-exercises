@@ -1,0 +1,7 @@
+gym==0.26.2
+matplotlib==3.10.3
+numpy==2.2.5
+pettingzoo==1.25.0
+seaborn==0.13.2
+torch
+pygame
